@@ -1,0 +1,22 @@
+{
+  "country": "Anguilla",
+  "country_code": "+1-264",
+  "operators": [
+    {
+      "carrier_name": "Digicel Anguilla",
+      "brand": "Digicel",
+      "mobile_prefixes": ["58", "53", "47", "45"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM 850", "UMTS 850/1900", "LTE 700"],
+      "notes": "Digicel Anguilla is one of the island’s main mobile network operators, providing GSM, 3G, and 4G LTE services. Its mobile numbers typically begin with prefixes such as +1 (264) 58x, 53x, 47x, or 45x. Digicel is known for its strong regional presence and affordable data plans."
+    },
+    {
+      "carrier_name": "Cable & Wireless (Anguilla) Ltd",
+      "brand": "FLOW",
+      "mobile_prefixes": ["23", "44", "46", "72"],
+      "mobile_number_digits": 10,
+      "network_type": ["UMTS 850/1900", "LTE 700"],
+      "notes": "FLOW (operated by Cable & Wireless Anguilla) is a major telecom provider offering 3G and 4G LTE mobile services. Common prefixes include +1 (264) 23x, 44x, 46x, and 72x. FLOW is known for reliable coverage and bundled mobile-internet packages across Anguilla."
+    }
+  ]
+}

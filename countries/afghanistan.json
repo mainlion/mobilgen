@@ -1,0 +1,46 @@
+{
+  "country": "Afghanistan",
+  "country_code": "+93",
+  "operators": [
+    {
+      "carrier_name": "Afghan Wireless Communication Company",
+      "brand": "AWCC",
+      "mobile_prefixes": ["070", "071"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM", "4G LTE"],
+      "notes": "Afghan Wireless (AWCC) is Afghanistan’s first mobile network operator, providing nationwide GSM and 4G LTE coverage across all 34 provinces. Renowned for its reliable connectivity and broad rural reach."
+    },
+    {
+      "carrier_name": "Telecom Development Company Afghanistan Ltd.",
+      "brand": "Roshan",
+      "mobile_prefixes": ["072", "079"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM", "UMTS"],
+      "notes": "Roshan is one of Afghanistan’s largest telecom operators, known for affordable plans, strong customer service, and quality GSM and UMTS network coverage."
+    },
+    {
+      "carrier_name": "Etisalat Afghanistan",
+      "brand": "Etisalat",
+      "mobile_prefixes": ["073", "078"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM", "UMTS", "4G LTE"],
+      "notes": "Etisalat, part of the global Etisalat Group, offers modern mobile services and fast 4G LTE data coverage in major Afghan cities."
+    },
+    {
+      "carrier_name": "MTN Afghanistan",
+      "brand": "MTN",
+      "mobile_prefixes": ["076", "077"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM", "3G"],
+      "notes": "MTN Afghanistan delivers GSM and 3G mobile services with competitive data and call bundles, backed by MTN Group’s international presence."
+    },
+    {
+      "carrier_name": "Afghan Telecom",
+      "brand": "Salaam",
+      "mobile_prefixes": ["074", "075"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM", "4G LTE"],
+      "notes": "Salaam by Afghan Telecom is a government-backed mobile service offering reliable GSM and growing 4G LTE connectivity, popular among public sector users."
+    }
+  ]
+}

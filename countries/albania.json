@@ -1,0 +1,22 @@
+{
+  "country": "Albania",
+  "country_code": "+355",
+  "operators": [
+    {
+      "carrier_name": "ONE Albania",
+      "brand": "ONE",
+      "mobile_prefixes": ["067", "068"],
+      "mobile_number_digits": 9,
+      "network_type": ["GSM", "UMTS", "LTE", "5G"],
+      "notes": "ONE Albania is a leading mobile network operator formed from the merger of ALBtelecom and One Telecommunications. It offers nationwide 4G and expanding 5G coverage, known for strong urban connectivity and modern digital services."
+    },
+    {
+      "carrier_name": "Vodafone Albania",
+      "brand": "Vodafone",
+      "mobile_prefixes": ["069"],
+      "mobile_number_digits": 9,
+      "network_type": ["GSM", "UMTS", "LTE", "5G"],
+      "notes": "Vodafone Albania is one of the country’s largest and most trusted telecom providers, offering reliable 4G LTE and 5G network coverage, extensive rural reach, and a wide range of mobile data and voice plans."
+    }
+  ]
+}

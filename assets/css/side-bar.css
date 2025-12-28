@@ -1,0 +1,61 @@
+/* ============================================
+   SIDEBAR GLOBAL (FULL HEIGHT, SCROLLABLE)
+============================================ */
+#sidebar {
+  position: fixed;
+  top: 70px;                       /* adjust according to header height */
+  right: 0;
+  width: 25%;
+  min-width: 280px;
+  height: calc(100vh - 70px);      /* full height sidebar */
+  display: flex;
+  flex-direction: column;
+
+  background: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 8px 0 0 8px;
+
+  z-index: 1030;
+
+  /* hidden state */
+  transform: translateX(100%);
+  opacity: 0;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+
+  box-shadow: -3px 0 10px rgba(0,0,0,0.15);
+}
+
+/* Visible state */
+#sidebar.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* Toggle button shift */
+#sidebar.show + .toggle-sidebar-btn {
+  right: 25%;
+}
+
+/* Scrollable body container */
+#sidebar .sidebar-body {
+  flex: 1;
+  overflow-y: auto;
+
+}
+
+/* MOBILE */
+@media (max-width: 991px) {
+  #sidebar {
+    width: 85%;
+    height: calc(100vh - 70px);
+  }
+  
+  #sidebar.show + .toggle-sidebar-btn {
+    right: 85%;
+  }
+
+  #mainArea.shifted {
+    transform: translateX(-80%);
+    margin-right: 0;
+  }
+}

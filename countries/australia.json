@@ -1,0 +1,30 @@
+{
+  "country": "Australia",
+  "country_code": "+61",
+  "operators": [
+    {
+      "carrier_name": "Telstra Corporation Ltd.",
+      "brand": "Telstra",
+      "mobile_prefixes": ["04"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM 900/1800 (2G, phased out)", "UMTS 850/2100 (3G, retired 2024)", "LTE 700/1800/2600 (4G)", "5G (Sub-6 GHz & mmWave)"],
+      "notes": "Telstra is Australia’s largest mobile network operator, providing extensive coverage across urban, regional, and remote areas. It was the first to launch 5G commercially nationwide and offers premium postpaid and enterprise connectivity solutions."
+    },
+    {
+      "carrier_name": "Singtel Optus Pty Ltd.",
+      "brand": "Optus",
+      "mobile_prefixes": ["04"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM 900/1800 (2G, phased out)", "UMTS 900/2100 (3G, retired 2024)", "LTE 700/1800/2600 (4G)", "5G (Sub-6 GHz)"],
+      "notes": "Optus, a subsidiary of Singapore’s Singtel Group, is Australia’s second-largest mobile operator. It offers comprehensive 4G LTE and 5G coverage in most populated regions and markets bundled plans with broadband, entertainment, and streaming services."
+    },
+    {
+      "carrier_name": "Vodafone Network Pty Ltd. (TPG Telecom)",
+      "brand": "Vodafone",
+      "mobile_prefixes": ["04"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM 900/1800 (2G, decommissioned 2018)", "UMTS 900/2100 (3G, retired 2024)", "LTE 850/1800/2100/2600 (4G)", "5G (Sub-6 GHz)"],
+      "notes": "Vodafone Australia, part of TPG Telecom, provides nationwide 4G coverage and expanding 5G service. It offers competitive prepaid and postpaid options with strong urban network performance and roaming partnerships across Asia-Pacific."
+    }
+  ]
+}

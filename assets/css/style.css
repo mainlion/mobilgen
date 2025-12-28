@@ -1,0 +1,574 @@
+body {
+  background-color: #f8f9fa;
+}
+
+/* ----------------------------------------------------------
+   GLOBAL MASONRY LAYOUT (Responsive Card Grid)
+---------------------------------------------------------- */
+.number-grid {
+
+}
+
+@media (min-width: 576px) {
+  .number-grid {
+    column-count: 2;
+  }
+}
+
+@media (min-width: 768px) {
+  .number-grid {
+    column-count: 3;
+  }
+}
+
+@media (min-width: 1200px) {
+  .number-grid {
+    column-count: 4;
+  }
+}
+
+.number-grid .number-card-wrapper {
+  break-inside: avoid;
+  margin-bottom: 1rem;
+}
+
+
+/* ----------------------------------------------------------
+   NUMBER CARD BASE
+---------------------------------------------------------- */
+.number-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  transition: transform .25s ease, box-shadow .25s ease;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(25px);
+  animation: cardReveal .6s ease-out forwards;
+}
+
+/* Stagger entry animation */
+.number-grid .number-card-wrapper:nth-child(1) .number-card { animation-delay: .05s; }
+.number-grid .number-card-wrapper:nth-child(2) .number-card { animation-delay: .12s; }
+.number-grid .number-card-wrapper:nth-child(3) .number-card { animation-delay: .18s; }
+.number-grid .number-card-wrapper:nth-child(4) .number-card { animation-delay: .25s; }
+
+@keyframes cardReveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.number-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+/* ----------------------------------------------------------
+   CARD IMAGE
+---------------------------------------------------------- */
+.number-card img.card-img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+
+/* ----------------------------------------------------------
+   NETWORK LOGO BADGE (top-left)
+---------------------------------------------------------- */
+.network-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 20;
+  background: #fff;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-size: .8rem;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,.12);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.network-badge img {
+  width: 18px;
+  height: 18px;
+}
+
+
+/* ----------------------------------------------------------
+   PREMIUM / NEW BADGE (top-right)
+---------------------------------------------------------- */
+/* ----------------------------------------------------------
+   BASE BADGE STYLE (same for all)
+---------------------------------------------------------- */
+.tag-badge {
+  position: absolute;
+  top: 10px;
+  right: -40px;
+  padding: 6px 50px;
+  font-size: .75rem;
+  font-weight: 700;
+  transform: rotate(45deg);
+  z-index: 15;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,.15);
+  transition: all .25s ease;
+}
+
+/* Glow + hover lift */
+.tag-badge:hover {
+  transform: rotate(45deg) translateY(-3px);
+  box-shadow: 0 0 10px rgba(255,255,255,.4);
+}
+
+/* ----------------------------------------------------------
+   NEW (pink / your existing)
+---------------------------------------------------------- */
+.tag-new {
+  background: #ff0066; /* hot pink */
+  box-shadow: 0 0 6px rgba(255,0,102,.6);
+
+}
+
+/* ----------------------------------------------------------
+   UPDATED (professional blue)
+---------------------------------------------------------- */
+.tag-updated {
+  background: #007bff; /* bootstrap primary blue */
+  box-shadow: 0 0 6px rgba(0,123,255,.6);
+
+}
+
+/* ----------------------------------------------------------
+   AWAITING (premium gold)
+---------------------------------------------------------- */
+.tag-awaits {
+  background: #f0ad4e; /* warm gold */
+  box-shadow: 0 0 6px rgba(240,173,78,.6);
+
+}
+
+
+
+/* ----------------------------------------------------------
+   PRICE RIBBON (bottom-left)
+---------------------------------------------------------- */
+.price-ribbon {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: #007bff;
+  color: white;
+  padding: 5px 14px;
+  border-radius: 10px;
+  font-size: .85rem;
+  font-weight: 700;
+  z-index: 20;
+}
+
+
+/* ----------------------------------------------------------
+   PHONE NUMBER TEXT
+---------------------------------------------------------- */
+.number-card h6 {
+  font-size: 1.1rem;
+  text-align: center;
+  padding: 8px;
+  color: #222;
+  transition: color .25s ease;
+}
+
+.number-card:hover h6 {
+  color: #007bff;
+}
+
+
+/* ----------------------------------------------------------
+   CLAIM BUTTON (pulse animation)
+---------------------------------------------------------- */
+.claim-btn {
+  border-radius: 50%;
+  width: 38px;
+  height: 38px;
+  background: #000;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  bottom: 50px;
+  right: 7px;
+  z-index: 30;
+  cursor: pointer;
+  animation: pulseBtn 1.4s infinite;
+}
+
+.claim-btn i {
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+@keyframes pulseBtn {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0,0,0,0.3); }
+  70% { transform: scale(1.15); box-shadow: 0 0 0 12px rgba(0,0,0,0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(0,0,0,0); }
+}
+
+.claim-btn:hover {
+  background: #333;
+}
+
+
+/* ----------------------------------------------------------
+   SKELETON LOADER
+---------------------------------------------------------- */
+.loader {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    #e3e3e3 0%,
+    #f1f1f1 50%,
+    #e3e3e3 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  z-index: 40;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.number-card.loaded .loader {
+  display: none;
+}
+
+
+/* ----------------------------------------------------------
+   DARK MODE (Auto)
+---------------------------------------------------------- */
+@media (prefers-color-scheme: dark) {
+  .number-card {
+    background: #1a1a1a;
+    box-shadow: 0 3px 12px rgba(255,255,255,0.08);
+  }
+
+  .number-card h6 {
+    color: #ddd;
+  }
+
+  .number-card:hover h6 {
+    color: #4da3ff;
+  }
+
+  .network-badge {
+    background: #222;
+    color: #fff;
+  }
+
+  .tag-badge {
+    background: #ff3385;
+  }
+
+  .price-ribbon {
+    background: #4da3ff;
+  }
+
+  .claim-btn {
+    background: #444;
+  }
+}
+
+/* Hide ALL verification badges first */
+/* ----------------------------------------------------------
+   BASE VERIFY BADGE (same style as tag-badge, but bottom-left)
+---------------------------------------------------------- */
+.verify-badge {
+  padding: 4px 6px 4px 6px;
+  border-radius: 12px;
+
+ /* transform: rotate(45deg);    opposite direction so it aligns */
+  z-index: 15;
+}
+
+/* Hover effect */
+.verify-badge:hover {
+  transform: translateY(6px);
+  box-shadow: 0 0 10px rgba(255,255,255,.4);
+}
+
+/* COLORS */
+.verify-badge.verified {
+  /*background: #6c757d; /* bootstrap secondary grey */
+  box-shadow: 0 0 6px rgba(108,117,125,.6);
+}
+
+.verify-badge.un-verified {
+  /*background: #dc3545; /* bootstrap danger red */
+  box-shadow: 0 0 6px rgba(220,53,69,.6);
+}
+
+.verify-badge.default {
+  /*background: #28a745; /* bootstrap success green */
+  box-shadow: 0 0 6px rgba(40,167,69,.6);
+}
+
+
+
+/* ----------------------------------------------------------
+   STAR RATING BADGE — CLEAR PROFESSIONAL STYLE
+---------------------------------------------------------- */
+.rating-badge {
+  padding: 4px 6px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(30, 144, 255, 0.35);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  z-index: 35;
+
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* Stars */
+.rating-badge .stars {
+  display: inline-flex;
+}
+
+.rating-badge .star {
+  color: #f0ad4e;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.rating-badge .star:hover {
+  transform: scale(1.25);
+  color: #ffc107;
+}
+
+/* Rating text — HIDDEN BY DEFAULT */
+.rating-text {
+  white-space: nowrap;
+  font-size: 13px;
+  color: #666;
+
+  overflow: hidden;
+  max-width: 0;
+  opacity: 0;
+  margin-left: 0;
+
+  transition:
+    max-width 0.35s ease,
+    opacity 0.25s ease,
+    margin-left 0.25s ease;
+}
+
+/* Show on hover (desktop) */
+.rating-badge:hover .rating-text {
+  max-width: 200px;
+  opacity: 1;
+  margin-left: 6px;
+}
+
+/* Show on click (mobile) */
+.rating-badge.show-text .rating-text {
+  max-width: 200px;
+  opacity: 1;
+  margin-left: 6px;
+}
+
+.network-dropdown {
+  display: none;
+  position: absolute;
+  top: 0px;       /* adjust for your badge height */
+  left: 0;
+  width: 100%;
+  background: #fff;
+  color: #222;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  z-index: 992200;
+}
+
+.network-dropdown.show {
+  display: block;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.network-badge {
+  cursor: pointer;
+}
+
+.network-dropdown {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  border: none;
+  background: transparent;
+  color: #333;
+  font-size: 18px;
+  cursor: pointer;
+}
+.nd-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  cursor: pointer;
+}
+
+.business-card {
+  padding: 14px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.business-card i {
+  font-size: 0.85rem;
+}
+
+
+    .carousel-item {
+      padding: 10px;
+    }
+    .carousel-control-prev,
+    .carousel-control-next {
+      width: auto;
+      top: 10px;
+      bottom: auto;
+      opacity: 0.7;
+    }
+    .carousel-control-prev {
+      right: 70px;
+      left: auto;
+    }
+    .carousel-control-next {
+      right: 20px;
+    }
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      background-color: rgba(0, 0, 0, 0.6);
+      border-radius: 50%;
+      width: 35px;
+      height: 35px;
+    }
+    .batch-title {
+      text-align: center;
+      font-weight: 600;
+      margin-bottom: 1rem;
+      color: #0d6efd;
+    }
+	
+.carousel-floating-global {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2500;
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  opacity: 0.85;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Remove left/right settings — JS will handle */
+.carousel-floating-global.left,
+.carousel-floating-global.right {
+  left: auto;
+  right: auto;
+}
+
+
+/* Floating toggle button */
+/* Smooth transitions */
+.transition-all {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Floating toggle button (right edge tab) */
+.toggle-sidebar-btn {
+  position: fixed;
+  top: 100px;
+  right: 0;
+  z-index: 1010;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  border-radius: 10px 0 0 10px;
+  font-size: 0.9rem;
+  padding: 10px 8px;
+  white-space: nowrap;
+  transition: right 0.3s ease-in-out;
+}
+
+
+
+#stickyHeader {
+  z-index: 2000;
+  transition: opacity 0.3s ease;
+  opacity: 0;
+}
+#stickyHeader.show {
+  opacity: 1;
+}
+
+
+/* Horizontal scroll for buttons */
+.horizontal-scroll {
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #ccc transparent;
+  max-width: 100%; /* adjust width if needed */
+}
+
+.scroll-inner {
+  display: flex;
+  gap: 0.4rem;
+  padding-bottom: 4px;
+}
+
+.horizontal-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.horizontal-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.horizontal-scroll::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 3px;
+}
+
+/* Optional: button hover and active styles for better UX */
+.scroll-inner .btn:hover {
+  background-color: #0d6efd;
+  color: white;
+}
+.scroll-inner .btn.active {
+  background-color: #0d6efd;
+  color: white;
+}
+

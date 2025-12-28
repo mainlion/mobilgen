@@ -1,0 +1,30 @@
+{
+  "country": "Argentina",
+  "country_code": "+54",
+  "operators": [
+    {
+      "carrier_name": "Claro Argentina (América Móvil / AMX Argentina S.A.)",
+      "brand": "Claro",
+      "mobile_prefixes": ["15", "9"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM 850", "UMTS 850/1900", "LTE (various bands)", "5G (selected cities)"],
+      "notes": "Major national operator. Mobile numbers when dialled locally often use a leading '15'; for international formats the '9' is inserted after the country code (+54 9 ...). Claro is operated by América Móvil and provides nationwide GSM, 3G, 4G LTE coverage and is rolling out 5G in several urban areas."
+    },
+    {
+      "carrier_name": "Movistar Argentina (Telefónica Móviles Argentina S.A.)",
+      "brand": "Movistar",
+      "mobile_prefixes": ["15", "9"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM 850", "UMTS 850/1900", "LTE (various bands)", "5G (selected areas)"],
+      "notes": "National operator owned by Telefónica. Uses local '15' prefix practice and international '9' after the country code for mobile numbers. Offers broad 3G/4G LTE coverage and has been deploying 5G services in major cities."
+    },
+    {
+      "carrier_name": "Personal (Telecom Personal S.A.)",
+      "brand": "Personal",
+      "mobile_prefixes": ["15", "9"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM 850", "UMTS 850/1900", "LTE (various bands)", "5G (selected deployments)"],
+      "notes": "Major national operator (Telecom/Personal). Follows Argentina's mobile dialing patterns (local '15', international '9' usage). Provides GSM, 3G, 4G LTE and has launched 5G services in multiple urban centres."
+    }
+  ]
+}

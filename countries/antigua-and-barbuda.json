@@ -1,0 +1,30 @@
+{
+  "country": "Antigua and Barbuda",
+  "country_code": "+1-268",
+  "operators": [
+    {
+      "carrier_name": "Digicel (Antigua and Barbuda) Ltd.",
+      "brand": "Digicel",
+      "mobile_prefixes": ["464", "720-729", "783", "785", "788"],
+      "mobile_number_digits": 10,
+      "network_type": ["UMTS 850", "LTE 700"],
+      "notes": "Digicel Antigua and Barbuda is a leading mobile network operator providing 3G and 4G LTE services. Common prefixes include +1 (268) 464 and 720–729. Digicel is known for fast mobile data, prepaid plans, and strong nationwide coverage."
+    },
+    {
+      "carrier_name": "Cable & Wireless Caribbean Cellular (Antigua) Ltd.",
+      "brand": "Flow",
+      "mobile_prefixes": ["770-775", "764", "783", "785", "788"],
+      "mobile_number_digits": 10,
+      "network_type": ["UMTS 850", "LTE 1700"],
+      "notes": "Flow (operated by Cable & Wireless) is one of the major telecom providers in Antigua and Barbuda. It offers reliable 3G and LTE services with number ranges such as +1 (268) 770–775 and 764. Flow provides competitive postpaid and data plans across the islands."
+    },
+    {
+      "carrier_name": "Antigua Public Utilities Authority (APUA) Telecoms",
+      "brand": "APUA",
+      "mobile_prefixes": ["268 268"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM 850", "GSM 1900"],
+      "notes": "APUA Telecoms is a smaller, government-owned operator in Antigua and Barbuda. It operates GSM mobile services under the prefix +1 (268) 268 and focuses on affordable local connectivity and utility-integrated telecom solutions."
+    }
+  ]
+}

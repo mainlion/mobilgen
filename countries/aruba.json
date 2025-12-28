@@ -1,0 +1,22 @@
+{
+  "country": "Aruba",
+  "country_code": "+297",
+  "operators": [
+    {
+      "carrier_name": "Servicio di Telecomunicacion di Aruba N.V.",
+      "brand": "SETAR",
+      "mobile_prefixes": ["56", "59", "64", "73", "74", "99"],
+      "mobile_number_digits": 7,
+      "network_type": ["GSM 900/1800 (2G)", "UMTS 850/2100 (3G)", "LTE 700/1800 (4G)"],
+      "notes": "SETAR (Servicio di Telecomunicacion di Aruba N.V.) is Aruba’s state-owned incumbent telecom provider, operating since 1986. It offers nationwide GSM, 3G, and 4G LTE coverage, with strong international roaming agreements and reliable service for residents and tourists."
+    },
+    {
+      "carrier_name": "Digicel Aruba Ltd.",
+      "brand": "Digicel",
+      "mobile_prefixes": ["63", "64", "66", "69", "96", "99"],
+      "mobile_number_digits": 7,
+      "network_type": ["UMTS 850/2100 (3G)", "LTE 700/1800 (4G)"],
+      "notes": "Digicel Aruba, part of the regional Digicel Group, provides mobile and broadband services across the island. It is known for competitive prepaid plans, affordable data bundles, and flexible tourist SIM options offering 3G and 4G LTE connectivity."
+    }
+  ]
+}

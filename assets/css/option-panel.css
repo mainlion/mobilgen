@@ -1,0 +1,95 @@
+/* ===============================
+   OPTIONS PANEL – MODAL STYLE
+   =============================== */
+
+/* DARK TRANSPARENT BACKDROP */
+.options-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+
+  display: none;           /* hidden initially */
+  opacity: 0;              /* start transparent */
+  transition: opacity 0.25s ease-in-out;
+  z-index: 99999;           /* must be above everything else */
+}
+
+/* When visible */
+.options-overlay.show {
+  display: block;
+  opacity: 1;
+}
+
+
+/* Floating left button */
+.toggle-options-btn {
+  position: fixed;
+  top: 120px;
+  left: 0;
+  z-index: 3055;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  border-radius: 0 8px 8px 0;
+  border: none;
+  background: var(--bs-secondary);
+  color: #fff;
+  padding: 10px 6px;
+  font-size: .9rem;
+  cursor: pointer;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.25);
+  transition: background .3s;
+}
+
+.toggle-options-btn:hover {
+  background: var(--bs-secondary-dark, #5a6268);
+}
+
+/* Slide-in Panel */
+.options-panel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 380px;
+  max-width: 90%;
+  height: 100vh;
+  background: #fff;
+  border-right: 1px solid #dee2e6;
+  z-index: 3060;
+  transform: translateX(-100%);
+  opacity: 0;
+  transition: transform .35s ease, opacity .3s ease;
+  display: flex;
+  flex-direction: column;
+  border-radius: 0 12px 12px 0;
+  box-shadow: 4px 0 12px rgba(0,0,0,0.25);
+}
+
+.options-panel.show {
+  transform: translateX(0);
+  opacity: 1;
+}
+
+/* Sticky Header */
+.options-panel .sticky-top {
+  background: #fff;
+  z-index: 2;
+  border-bottom: 1px solid #dee2e6;
+}
+
+/* Scrollable Body */
+.options-body {
+  
+  overflow-y: auto;
+  height: calc(100vh - 60px);
+}
+
+/* Mobile Tweaks */
+@media (max-width: 768px) {
+  .toggle-options-btn {
+    top: 150px;
+  }
+  .options-panel {
+    width: 90%;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "country": "Angola",
+  "country_code": "+244",
+  "operators": [
+    {
+      "carrier_name": "Unitel S.A.",
+      "brand": "Unitel",
+      "mobile_prefixes": ["92", "93"],
+      "mobile_number_digits": 9,
+      "network_type": ["GSM 900", "GSM 1800", "UMTS 2100", "LTE 1800+"],
+      "notes": "Unitel is Angola’s largest mobile network operator, offering extensive 2G, 3G, and 4G LTE coverage nationwide. Mobile numbers typically start with prefixes 92 or 93. The company is known for strong network reliability and a wide range of data and voice services."
+    },
+    {
+      "carrier_name": "MOVICEL Telecommunications S.A.",
+      "brand": "Movicel",
+      "mobile_prefixes": ["91"],
+      "mobile_number_digits": 9,
+      "network_type": ["GSM 900", "GSM 1800", "UMTS 900", "LTE 1800+"],
+      "notes": "Movicel is one of Angola’s main telecom operators, using the 91 prefix for mobile numbers. It provides GSM, 3G, and LTE services with a focus on affordable voice and data packages."
+    },
+    {
+      "carrier_name": "Africell Angola",
+      "brand": "Africell",
+      "mobile_prefixes": ["923"],
+      "mobile_number_digits": 9,
+      "network_type": ["4G LTE", "5G-ready"],
+      "notes": "Africell entered the Angolan telecom market in 2022 as a new-generation operator. The company delivers high-speed 4G LTE connectivity and is preparing to launch 5G services, using the 923 prefix for mobile subscribers."
+    }
+  ]
+}

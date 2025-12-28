@@ -1,0 +1,30 @@
+{
+  "country": "Armenia",
+  "country_code": "+374",
+  "operators": [
+    {
+      "carrier_name": "Team Telecom Armenia",
+      "brand": "Team",
+      "mobile_prefixes": ["91","99","96","43","33","97"],
+      "mobile_number_digits": 8,
+      "network_type": ["2G","3G","4G","5G"],
+      "notes": "Formerly Beeline/ArmenTel; uses prefixes 91/99/96/43/33/97. :contentReference[oaicite:1]{index=1}"
+    },
+    {
+      "carrier_name": "VivaCell-MTS Armenia",
+      "brand": "VivaCell",
+      "mobile_prefixes": ["93","94","77","98","49"],
+      "mobile_number_digits": 8,
+      "network_type": ["2G","3G","4G","5G"],
+      "notes": "Major operator; uses prefixes 93/94/77/98/49. :contentReference[oaicite:2]{index=2}"
+    },
+    {
+      "carrier_name": "Ucom LLC",
+      "brand": "Ucom",
+      "mobile_prefixes": ["55","95","41","44","66","50"],
+      "mobile_number_digits": 8,
+      "network_type": ["2G","3G","4G","5G"],
+      "notes": "Also a major operator in Armenia; uses prefixes 55/95/41/44/66/50. :contentReference[oaicite:3]{index=3}"
+    }
+  ]
+}

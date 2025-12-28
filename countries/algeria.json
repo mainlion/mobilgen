@@ -1,0 +1,30 @@
+{
+  "country": "Algeria",
+  "country_code": "+213",
+  "operators": [
+    {
+      "carrier_name": "Algérie Télécom Mobile",
+      "brand": "Mobilis",
+      "mobile_prefixes": ["6xx"],
+      "mobile_number_digits": 9,
+      "network_type": ["2G", "3G", "4G LTE", "5G (licence awarded)"],
+      "notes": "Mobilis is the state-owned mobile network operator in Algeria and one of the country's largest telecom providers. Known for its strong nationwide coverage, Mobilis offers 2G, 3G, and 4G LTE services, and has been licensed to roll out 5G technology."
+    },
+    {
+      "carrier_name": "Optimum Telecom Algérie",
+      "brand": "Djezzy",
+      "mobile_prefixes": ["7xx"],
+      "mobile_number_digits": 9,
+      "network_type": ["2G", "3G", "4G LTE", "5G (licence awarded)"],
+      "notes": "Djezzy is a major private mobile operator in Algeria, established in 2001. It provides extensive 4G LTE coverage, competitive data plans, and has also been granted a 5G licence for future expansion."
+    },
+    {
+      "carrier_name": "Ooredoo Algeria",
+      "brand": "Ooredoo",
+      "mobile_prefixes": ["5xx"],
+      "mobile_number_digits": 9,
+      "network_type": ["2G", "3G", "4G LTE", "5G (licence awarded)"],
+      "notes": "Ooredoo Algeria, formerly known as Nedjma, is part of the international Ooredoo Group. It was the first operator to launch 4G services across all Algerian provinces and continues to lead in mobile innovation and customer experience."
+    }
+  ]
+}

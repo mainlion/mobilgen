@@ -1,0 +1,22 @@
+{
+  "country": "American Samoa",
+  "country_code": "+1-684",
+  "operators": [
+    {
+      "carrier_name": "American Samoa Telecommunications Authority",
+      "brand": "ASTCA",
+      "mobile_prefixes": ["731", "733", "770", "782"],
+      "mobile_number_digits": 7,
+      "network_type": ["CDMA (legacy)", "4G LTE"],
+      "notes": "ASTCA is the primary telecommunications provider in American Samoa. The company operates a modern 4G LTE network with reliable island-wide coverage. Prefix 782 was introduced in 2019 as part of its LTE expansion."
+    },
+    {
+      "carrier_name": "Bluesky Communications",
+      "brand": "Bluesky",
+      "mobile_prefixes": ["733", "788", "789"],
+      "mobile_number_digits": 7,
+      "network_type": ["GSM 850/1900", "UMTS 850", "LTE 700/1900"],
+      "notes": "Bluesky is a privately owned mobile network operator offering GSM, UMTS, and LTE services across American Samoa. Known for fast data speeds and affordable prepaid plans, it competes closely with ASTCA in mobile and internet services."
+    }
+  ]
+}

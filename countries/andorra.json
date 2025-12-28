@@ -1,0 +1,14 @@
+{
+  "country": "Andorra",
+  "country_code": "+376",
+  "operators": [
+    {
+      "carrier_name": "Andorra Telecom",
+      "brand": "Mobiland",
+      "mobile_prefixes": ["3","6"],
+      "mobile_number_digits": 6,
+      "network_type": ["GSM", "UMTS", "LTE", "5G"],
+      "notes": "The national telecom company and sole mobile network operator in Andorra. Mobile numbers begin with '3' or '6'. :contentReference[oaicite:1]{index=1}"
+    }
+  ]
+}

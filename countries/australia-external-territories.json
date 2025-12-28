@@ -1,0 +1,38 @@
+{
+  "country": "Australia (External Territories)",
+  "country_code": "+672",
+  "operators": [
+    {
+      "carrier_name": "External Territories Shared Numbering Range",
+      "brand": null,
+      "mobile_prefixes": ["1X"],
+      "mobile_number_digits": 6,
+      "network_type": null,
+      "notes": "Several Australian external territories use the +672 country code, with local numbers formatted as +672 1X XXXX. These include Norfolk Island, Christmas Island, and Cocos (Keeling) Islands. Availability of mobile networks varies by territory, and roaming is not guaranteed."
+    },
+    {
+      "carrier_name": "Norfolk Island Telecom (Norfolk Island Regional Council)",
+      "brand": "NIT",
+      "mobile_prefixes": ["1X"],
+      "mobile_number_digits": 6,
+      "network_type": ["3G", "4G"],
+      "notes": "Norfolk Island Telecom provides mobile and fixed-line services on Norfolk Island under the +672 numbering plan. Coverage is available mainly around Kingston, Burnt Pine, and surrounding settlements. Visitors should confirm roaming and local SIM availability prior to travel."
+    },
+    {
+      "carrier_name": "Christmas Island & Cocos (Keeling) Islands Services",
+      "brand": null,
+      "mobile_prefixes": ["1X"],
+      "mobile_number_digits": 6,
+      "network_type": ["3G", "4G"],
+      "notes": "Mobile services on Christmas Island and the Cocos (Keeling) Islands are operated in partnership with Australian mainland carriers. These islands also use the +672 1X XXXX numbering format, and connectivity may rely on satellite or limited terrestrial infrastructure."
+    },
+    {
+      "carrier_name": "Australian Antarctic Territory (Research Base Communications)",
+      "brand": null,
+      "mobile_prefixes": ["1X"],
+      "mobile_number_digits": 6,
+      "network_type": null,
+      "notes": "The Australian Antarctic Territory also falls under the +672 numbering range. Telecommunications are restricted to research stations and are primarily satellite-based (e.g., Inmarsat, Iridium). No public mobile network operates in this region."
+    }
+  ]
+}

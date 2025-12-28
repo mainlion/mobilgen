@@ -1,0 +1,110 @@
+{
+  "country": "Nigeria",
+  "country_code": "+234",
+  "operators": [
+    {
+      "carrier_name": "MTN Nigeria Communications Plc",
+      "brand": "MTN",
+      "mobile_prefixes": ["703", "704", "706", "803", "806", "810", "813", "814", "816", "903", "906", "913", "916"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM (2G)", "UMTS (3G)", "LTE (4G)", "5G"],
+      "notes": "MTN Nigeria is the largest mobile network operator by subscriber base. It offers nationwide GSM, 3G, and 4G LTE coverage, with 5G services launched in major cities including Lagos, Abuja, Port Harcourt, and Ibadan."
+    },
+    {
+      "carrier_name": "Airtel Networks Limited (Airtel Nigeria)",
+      "brand": "Airtel",
+      "mobile_prefixes": ["701", "708", "802", "808", "812", "901", "902", "904", "907", "912", "915"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM (2G)", "UMTS (3G)", "LTE (4G)", "5G"],
+      "notes": "Airtel Nigeria is the country’s second largest operator, offering reliable 4G LTE coverage and expanding 5G services. It is recognized for strong national reach and innovative voice and data bundles."
+    },
+    {
+      "carrier_name": "Globacom Limited (Glo Mobile)",
+      "brand": "Glo",
+      "mobile_prefixes": ["705", "805", "807", "811", "815", "905", "915"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM (2G)", "UMTS (3G)", "LTE (4G)"],
+      "notes": "Glo Mobile is a wholly Nigerian-owned operator offering wide GSM and LTE coverage. It is known for competitive data pricing and serving both urban and rural markets across Nigeria."
+    },
+    {
+      "carrier_name": "Emerging Markets Telecommunications Services Ltd (9mobile)",
+      "brand": "9mobile",
+      "mobile_prefixes": ["809", "817", "818", "908", "909"],
+      "mobile_number_digits": 10,
+      "network_type": ["GSM (2G)", "UMTS (3G)", "LTE (4G)"],
+      "notes": "9mobile provides high-quality voice and data services with strong enterprise and SME connectivity solutions. Known for its innovation and customer service focus."
+    },
+    {
+      "carrier_name": "Nigeria Telecommunications Limited (NTEL)",
+      "brand": "NTEL",
+      "mobile_prefixes": ["804"],
+      "mobile_number_digits": 10,
+      "network_type": ["LTE (4G)", "VoLTE"],
+      "notes": "NTEL is a 4G-only operator offering voice-over-LTE and high-speed data services in select cities including Lagos, Abuja, and Port Harcourt."
+    },
+    {
+      "carrier_name": "Smile Communications Nigeria Ltd",
+      "brand": "Smile",
+      "mobile_prefixes": ["7020", "7025"],
+      "mobile_number_digits": 10,
+      "network_type": ["LTE (4G)"],
+      "notes": "Smile Communications operates a 4G LTE broadband network in major cities such as Lagos, Port Harcourt, Abuja, Ibadan, and Kaduna. It focuses on data and VoLTE-based voice services for home and business users."
+    },
+    {
+      "carrier_name": "Spectranet Limited",
+      "brand": "Spectranet",
+      "mobile_prefixes": null,
+      "mobile_number_digits": null,
+      "network_type": ["LTE (4G broadband)"],
+      "notes": "Spectranet provides fixed wireless broadband internet services using 4G LTE technology in key urban centers like Lagos, Abuja, Ibadan, and Port Harcourt. It operates as a data-only ISP, not a GSM voice operator."
+    },
+    {
+      "carrier_name": "Globacom MVNO Partners",
+      "brand": null,
+      "mobile_prefixes": null,
+      "mobile_number_digits": null,
+      "network_type": null,
+      "notes": "Includes small regional MVNOs operating under wholesale partnerships with Globacom’s network infrastructure."
+    },
+    {
+      "carrier_name": "Beeptool Communications",
+      "brand": "Beeptool",
+      "mobile_prefixes": null,
+      "mobile_number_digits": null,
+      "network_type": ["MVNO (planned)"],
+      "notes": "Licensed MVNO under Nigeria’s new virtual operator framework regulated by NCC; rollout planned for voice and data services."
+    },
+    {
+      "carrier_name": "NextGen MVNO",
+      "brand": "NextGen",
+      "mobile_prefixes": null,
+      "mobile_number_digits": null,
+      "network_type": ["MVNO (planned)"],
+      "notes": "Planned MVNO licensed by the Nigerian Communications Commission (NCC) to provide nationwide mobile services through MNO partnerships."
+    },
+    {
+      "carrier_name": "Amcon Telecoms",
+      "brand": "Amcon",
+      "mobile_prefixes": null,
+      "mobile_number_digits": null,
+      "network_type": ["MVNO (planned)"],
+      "notes": "Licensed MVNO expected to operate under NCC’s Virtual Network Operator framework."
+    },
+    {
+      "carrier_name": "Adventus Network",
+      "brand": "Adventus",
+      "mobile_prefixes": null,
+      "mobile_number_digits": null,
+      "network_type": ["MVNO (planned)"],
+      "notes": "Newly licensed MVNO by NCC to operate on host MNO infrastructure in Nigeria."
+    },
+    {
+      "carrier_name": "MNOX Africa",
+      "brand": "MNOX",
+      "mobile_prefixes": null,
+      "mobile_number_digits": null,
+      "network_type": ["MVNO (planned)"],
+      "notes": "Upcoming MVNO licensee approved by NCC as part of Nigeria’s efforts to diversify mobile competition."
+    }
+  ]
+}
